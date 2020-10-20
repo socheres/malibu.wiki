@@ -20,7 +20,7 @@
 
 https://docs.google.com/spreadsheets/d/1Z7EJo-RxU32EN0nrrn9sXwVxmrLrUyZQ3j8mdiwOluE/edit?usp=sharing
 
-## Beispiel 2. Die Gesamtzahl der in Deutschland vorhandene Exemplare ermitteln
+## Beispiel 2. Die Gesamtzahl der in Deutschland vorhandenen Exemplare ermitteln
 
 https://docs.google.com/spreadsheets/d/1DpyAFni44JsbEHrlXATClVQtHwCoL9hWDgcMeaQuzzc/edit?usp=sharing
 
