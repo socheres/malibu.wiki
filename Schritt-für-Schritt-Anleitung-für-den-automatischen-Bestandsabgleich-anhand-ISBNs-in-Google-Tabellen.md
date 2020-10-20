@@ -4,7 +4,7 @@
 1. In der ersten Spalte "A" pro Zelle eine ISBN oder eine bibliographische Angabe mit ISBN eintragen.
 2. Falls die ISBNs aus der Spalte "A" extrahiert werden soll, dann in die Zelle "B1" folgende Formel eintragen:
 `=CONCATENATE(REGEXEXTRACT(A1; "\b(?:ISBN(?::? ?| ))?((?:97[89])?\d{9}[\dx])\b|\b(?:ISBN(?::? ?| ))?((?:97[89])?[0-9]+[- ][0-9]+[- ][0-9]+[- ][0-9]*[- ]*[xX0-9])\b"))`
-- Durch Ziehen oder Doppelklick des Füllzeichens die Formel in Zelle "B1" auf ganze Spalte "B" anwenden. Bewegen Sie dafür den Cursor in die untere rechte Ecke der Zelle "B1".
+- Durch Ziehen oder Doppelklick des Füllzeichens die Formel in Zelle "B1" auf ganze Spalte "B" anwenden. Bewegen Sie dafür den Cursor in die untere rechte Ecke der Zelle "B1" bis sich der Curser in ein Kreuz verwandelt.
 3. Falls die ISBN mit dem Unterstützungstool für Fachreferatsarbeit [malibu](https://data.bib.uni-mannheim.de/malibu/isbn/suche.html?isbn=) verlinkt werden soll, dann in die Zelle "C1" folgende Formel eintragen:
 `=HYPERLINK(CONCATENATE("http://data.bib.uni-mannheim.de/services/isbn/suche.html?isbn="; B1); B1)`
 4. Für den automatischen Bestandsabgleich in die Zelle „D1“ folgende Formel eintragen:
