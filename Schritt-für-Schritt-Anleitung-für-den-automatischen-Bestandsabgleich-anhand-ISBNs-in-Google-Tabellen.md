@@ -16,9 +16,13 @@
 + "Formatierungsregeln" "Text enthält" auswählen und den Wert `,21` eigeben und auf "FERTIG" kliken.
 + Auf "Weitere Regel hinzufügen" klicken und "Formatierungsregeln" "Text beginnt mit" auswählen und den Wert `21` eigeben und auf "FERTIG" kliken und "Bedingte Formatierung" schließen.
 
-##Beispiel
+## Beispiel 1. Bestandsabgleich mit dem Tübinger Bestand
 
 https://docs.google.com/spreadsheets/d/1Z7EJo-RxU32EN0nrrn9sXwVxmrLrUyZQ3j8mdiwOluE/edit?usp=sharing
+
+## Beispiel 2. Exemplarzahl in Deutschland
+
+https://docs.google.com/spreadsheets/d/1DpyAFni44JsbEHrlXATClVQtHwCoL9hWDgcMeaQuzzc/edit?usp=sharing
 
 
 
