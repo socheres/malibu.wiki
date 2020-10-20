@@ -13,8 +13,8 @@
 5. Für den Bestandsabgleich mit dem Tübinger Bestand sind noch folgende Schritte notwendig
 + Spalte "D" auswählen.
 + Klicken Sie auf "Format" > "Bedingte Formatierung" in der Menüleiste
-+ "Formatierungsregeln" "Text enthält" auswählen und den Wert `,21` eigeben und auf "FERTIG" kliken.
-+ Auf "Weitere Regel hinzufügen" klicken und "Formatierungsregeln" "Text beginnt mit" auswählen und den Wert `21` eigeben und auf "FERTIG" kliken und "Bedingte Formatierung" schließen.
++ "Formatierungsregeln" "Text enthält" auswählen und den Wert `,21` eingeben - Komma vor 21 nicht vergessen! - und auf "FERTIG" kliken.
++ Auf "Weitere Regel hinzufügen" klicken und "Formatierungsregeln" "Text beginnt mit" auswählen und den Wert `21` eingeben und auf "FERTIG" kliken und "Bedingte Formatierung" schließen.
 
 ## Beispiel 1. Bestandsabgleich mit dem Tübinger Bestand
 
